@@ -1,0 +1,37 @@
+
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #243b55;
+    font-weight: bold;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.form-control,
+.form-select {
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.btn-primary {
+    background-color: #691515;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background-color: #770f0f;
+}
